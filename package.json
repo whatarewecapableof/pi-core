@@ -7,7 +7,7 @@
   "license": "UNLICENSED",
   "repository": "github:whatarewecapableof/pi-core",
   "scripts": {
-    "test": "node --test extensions/core/index.test.ts"
+    "test": "node --test extensions/core/index.test.ts skills/project-context/scripts/seed.test.mjs"
   },
   "pi": {
     "extensions": ["./extensions/core/index.ts"],
